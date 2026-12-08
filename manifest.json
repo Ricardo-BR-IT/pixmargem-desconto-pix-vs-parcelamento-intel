@@ -1,0 +1,30 @@
+{
+  "slug": "pixmargem-desconto-pix-vs-parcelamento-intel",
+  "name": "PixMargem: Desconto PIX vs Parcelamento Inteligente",
+  "platform": "nuvemshop",
+  "niche": "Nuvemshop App Store • Gestão de Margem e Conversão",
+  "pitch_summary": "Calcula dinamicamente a margem líquida por SKU considerando o desconto progressivo via PIX versus o custo de antecipação de recebíveis do cartão parcelado, injetando preços otimizados via API v1 da Nuvemshop sem corroer o lucro.",
+  "price_display": "R$ 97,00/mês",
+  "actions": [
+    "calculate_dynamic_pix_discount",
+    "sync_sku_checkout_prices",
+    "audit_gateway_fee_margin"
+  ],
+  "sample_payload": {
+    "store_id": "982341",
+    "sku": "CAMISA-LINHO-BRANCA-G",
+    "base_price_brl": 249.9,
+    "cost_price_brl": 85.0,
+    "gateway_fee_pix_percent": 0.99,
+    "gateway_fee_credit_12x_percent": 14.85,
+    "max_discount_pix_percent": 8.5,
+    "enforce_minimum_margin_percent": 25.0
+  },
+  "scopes": [
+    "read_products",
+    "write_products",
+    "read_orders",
+    "read_shipping"
+  ],
+  "payment_url": "https://buy.stripe.com/eVq14p2VP4pY6G8cEr9N51y"
+}
